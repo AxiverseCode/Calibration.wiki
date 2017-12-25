@@ -1,0 +1,5 @@
+### Basics
+- [[Home]]
+
+### Lore
+- [[Storyline]]
